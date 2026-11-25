@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learnify | E-Learning Platform</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #f5f7ff;
+            color: #1e293b;
+        }
+
+        header {
+            background: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #4f46e5;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #334155;
+            margin-left: 25px;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #4f46e5;
+        }
+
+        .hero {
+            padding: 80px 8%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            background: linear-gradient(135deg, #eef2ff, #f8fafc);
+        }
+
+        .hero-content {
+            max-width: 600px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #4f46e5;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #64748b;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 28px;
+            background: #4f46e5;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #3730a3;
+            transform: translateY(-2px);
+        }
+
+        .hero-card {
+            background: white;
+            padding: 35px;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(79,70,229,0.12);
+            text-align: center;
+            min-width: 280px;
+        }
+
+        .hero-card .icon {
+            font-size: 75px;
+            margin-bottom: 15px;
+        }
+
+        .hero-card h3 {
+            color: #4f46e5;
+            margin-bottom: 10px;
+        }
+
+        .features {
+            padding: 65px 8%;
+            text-align: center;
+        }
+
+        .features h2 {
+            font-size: 34px;
+            margin-bottom: 12px;
+        }
+
+        .section-description {
+            color: #64748b;
+            margin-bottom: 40px;
+        }
+
+        .feature-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 35px 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+            transition: 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(79,70,229,0.12);
+        }
+
+        .feature-card .icon {
+            font-size: 45px;
+            margin-bottom: 20px;
+        }
+
+        .feature-card h3 {
+            margin-bottom: 15px;
+            color: #334155;
+        }
+
+        .feature-card p {
+            color: #64748b;
+            line-height: 1.6;
+        }
+
+        .cta {
+            margin: 20px 8% 65px;
+            padding: 45px 25px;
+            text-align: center;
+            background: #4f46e5;
+            color: white;
+            border-radius: 18px;
+        }
+
+        .cta h2 {
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .cta p {
+            margin-bottom: 25px;
+        }
+
+        .cta .btn {
+            background: white;
+            color: #4f46e5;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: white;
+            color: #64748b;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding: 55px 6%;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .feature-container {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-card {
+                min-width: auto;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Learnify</div>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/api/quizzes/">Quizzes</a>
+        <a href="/api/analytics/">Analytics</a>
+        <a href="/admin/">Admin</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>
+            Learn New Skills.<br>
+            <span>Test Your Knowledge.</span>
+        </h1>
+
+        <p>
+            Welcome to Learnify, your online learning platform.
+            Explore quizzes, improve your knowledge, and track
+            your learning progress in one place.
+        </p>
+
+        <a href="/api/quizzes/" class="btn">
+            Start Learning →
+        </a>
+    </div>
+
+    <div class="hero-card">
+        <div class="icon">📚</div>
+        <h3>Learn. Practice. Achieve.</h3>
+        <p>Make learning simple and interactive.</p>
+    </div>
+</section>
+
+<section class="features">
+    <h2>Why Choose Learnify?</h2>
+
+    <p class="section-description">
+        Everything you need to make learning effective.
+    </p>
+
+    <div class="feature-container">
+
+        <div class="feature-card">
+            <div class="icon">📖</div>
+            <h3>Interactive Quizzes</h3>
+            <p>
+                Practice questions and test your understanding
+                through online quizzes.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <div class="icon">🎯</div>
+            <h3>Instant Results</h3>
+            <p>
+                Calculate your quiz score and understand
+                your performance.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <div class="icon">📊</div>
+            <h3>Performance Analytics</h3>
+            <p>
+                View quiz results and monitor your
+                learning progress.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="cta">
+    <h2>Start Your Learning Journey Today!</h2>
+    <p>Explore quizzes and improve your skills.</p>
+
+    <a href="/api/quizzes/" class="btn">
+        Explore Quizzes
+    </a>
+</section>
+
+<footer>
+    <p>
+        © 2026 Learnify | E-Learning Platform with Quiz Module
+    </p>
+</footer>
+
+</body>
+</html>
